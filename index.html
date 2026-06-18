@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelEase - Your Perfect Travel Partner</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo" data-page="home">
+                    <i class="fas fa-plane"></i> TravelEase
+                </a>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#" data-page="home" class="active">Home</a></li>
+                    <li><a href="#" data-page="packages">Packages</a></li>
+                    <li><a href="#" data-page="bookings">My Bookings</a></li>
+                    <li><a href="#" data-page="gallery">Gallery</a></li>
+                    <li><a href="#" data-page="contact">Contact</a></li>
+                    <li><a href="#" data-page="about">About</a></li>
+                </ul>
+                
+                <div class="user-actions">
+                    <div class="user-info hidden" id="userInfo">
+                        <div class="user-avatar" id="userAvatar">U</div>
+                        <span id="userName">User</span>
+                    </div>
+                    <a href="#" class="btn btn-outline" id="loginBtn">Login</a>
+                    <a href="#" class="btn" id="registerBtn">Register</a>
+                    <a href="#" class="btn btn-accent hidden" id="logoutBtn">Logout</a>
+                </div>
+                
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content container">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <h1>Discover Amazing Places With Us</h1>
+                <p>Explore the world's most breathtaking destinations with our expertly curated travel packages. From tropical beaches to majestic mountains, we have the perfect adventure for you.</p>
+                <a href="#" data-page="packages" class="btn btn-accent">Explore Packages</a>
+            </div>
+            
+            <div class="section-title">
+                <h2>Featured Packages</h2>
+                <p>Check out our most popular travel packages selected for an unforgettable experience</p>
+            </div>
+            
+            <div class="packages-grid" id="featuredPackages"></div>
+            
+            <div class="text-center mt-30">
+                <a href="#" data-page="packages" class="btn">View All Packages</a>
+            </div>
+        </section>
+
+        <!-- Packages Page -->
+        <section id="packages" class="page">
+            <div class="section-title">
+                <h2>Travel Packages</h2>
+                <p>Browse our wide selection of travel packages to find your perfect getaway</p>
+            </div>
+            
+            <div class="packages-grid" id="allPackages"></div>
+        </section>
+
+        <!-- Bookings Page -->
+        <section id="bookings" class="page">
+            <div class="section-title">
+                <h2>My Bookings</h2>
+                <p>View and manage all your travel bookings in one place</p>
+            </div>
+            
+            <div class="bookings-container">
+                <div id="bookingsList"></div>
+                
+                <div>
+                    <div class="booking-card">
+                        <h3>Booking Summary</h3>
+                        <div class="booking-details mt-20">
+                            <div class="booking-detail-item">
+                                <h4>Total Bookings</h4>
+                                <p id="totalBookings">0</p>
+                            </div>
+                            <div class="booking-detail-item">
+                                <h4>Confirmed</h4>
+                                <p id="confirmedBookings">0</p>
+                            </div>
+                            <div class="booking-detail-item">
+                                <h4>Pending</h4>
+                                <p id="pendingBookings">0</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-card mt-20">
+                        <h3>Quick Actions</h3>
+                        <div class="mt-20">
+                            <button class="btn btn-outline" id="newBookingBtn" style="width: 100%; margin-bottom: 10px;">New Booking</button>
+                            <button class="btn btn-secondary" id="downloadBookingsBtn" style="width: 100%;">Download Itinerary</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Page -->
+        <section id="gallery" class="page">
+            <div class="section-title">
+                <h2>Travel Gallery</h2>
+                <p>Get inspired by beautiful photos from our travelers around the world</p>
+            </div>
+            
+            <div class="gallery-container" id="galleryContainer"></div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="page">
+            <div class="section-title">
+                <h2>Contact Us</h2>
+                <p>Get in touch with our travel experts for any questions or custom travel plans</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h3>Our Address</h3>
+                            <p>123 Travel Street, Adventure City, AC 12345</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h3>Phone Number</h3>
+                            <p>+1 (234) 567-8900</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h3>Email Address</h3>
+                            <p>travelease283@gmail.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h3>Working Hours</h3>
+                            <p>Monday - Friday: 9:00 AM - 6:00 PM</p>
+                            <p>Saturday: 10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="contactName" class="form-label">Full Name</label>
+                            <input type="text" id="contactName" class="form-control" >
+                            <div class="error-message" id="contactNameError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactEmail" class="form-label">Email Address</label>
+                            <input type="email" id="contactEmail" class="form-control" >
+                            <div class="error-message" id="contactEmailError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactSubject" class="form-label">Subject</label>
+                            <input type="text" id="contactSubject" class="form-control" >
+                            <div class="error-message" id="contactSubjectError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contactMessage" class="form-label">Message</label>
+                            <textarea id="contactMessage" class="form-control" ></textarea>
+                            <div class="error-message" id="contactMessageError"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;">Send Message</button>
+                        <div id="contactFormMessage" class="mt-20"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page">
+            <div class="section-title">
+                <h2>About TravelEase</h2>
+                <p>Learn more about our mission and commitment to providing exceptional travel experiences</p>
+            </div>
+            
+            <div class="contact-container">
+                <div>
+                    <h3>Our Story</h3>
+                    <p class="mt-20">Founded in 2010, TravelEase began with a simple mission: to make extraordinary travel experiences accessible to everyone. What started as a small team of travel enthusiasts has grown into a trusted agency serving thousands of happy travelers worldwide.</p>
+                    
+                    <h3 class="mt-30">Our Mission</h3>
+                    <p class="mt-20">We believe that travel has the power to transform lives. Our mission is to create seamless, memorable journeys that connect people with the world's most incredible destinations while providing exceptional value and service.</p>
+                    
+                    <h3 class="mt-30">Why Choose Us</h3>
+                    <ul class="mt-20">
+                        <li><i class="fas fa-check-circle" style="color: var(--primary);"></i> Expertly curated travel packages</li>
+                        <li><i class="fas fa-check-circle" style="color: var(--primary);"></i> 24/7 customer support</li>
+                        <li><i class="fas fa-check-circle" style="color: var(--primary);"></i> Best price guarantee</li>
+                        <li><i class="fas fa-check-circle" style="color: var(--primary);"></i> Sustainable travel options</li>
+                        <li><i class="fas fa-check-circle" style="color: var(--primary);"></i> Flexible booking policies</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <div class="booking-card">
+                        <h3>Our Team</h3>
+                        <p class="mt-20">Our team consists of experienced travel experts, destination specialists, and customer service professionals who are passionate about creating unforgettable travel experiences.</p>
+                        
+                        <div class="mt-30">
+                            <h4>Contact Our Team</h4>
+                            <div class="mt-20">
+                                <button class="btn btn-outline" data-page="contact">Get In Touch</button>
+                                <button class="btn btn-secondary mt-20" id="teamContactBtn">Email Our Team</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-card mt-20">
+                        <h3>Travel Statistics</h3>
+                        <div class="booking-details mt-20">
+                            <div class="booking-detail-item">
+                                <h4>Destinations</h4>
+                                <p>50+</p>
+                            </div>
+                            <div class="booking-detail-item">
+                                <h4>Happy Travelers</h4>
+                                <p>10,000+</p>
+                            </div>
+                            <div class="booking-detail-item">
+                                <h4>Years Experience</h4>
+                                <p>13+</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Login Page -->
+        <section id="login" class="page">
+            <div class="auth-container">
+                <div class="auth-box">
+                    <h2 class="auth-title">Login to Your Account</h2>
+                    
+                    <form id="loginForm" class="auth-form">
+                        <div id="loginMessage"></div>
+                        
+                        <div class="form-group">
+                            <label for="loginEmail" class="form-label">Email Address</label>
+                            <input type="email" id="loginEmail" class="form-control">
+                            <div class="error-message" id="loginEmailError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="loginPassword" class="form-label">Password</label>
+                            <input type="password" id="loginPassword" class="form-control">
+                            <div class="error-message" id="loginPasswordError"></div>
+                        </div>
+                        
+                        <div class="form-group" style="display: flex; justify-content: space-between; align-items: center;">
+                            <div>
+                                <input type="checkbox" id="rememberMe">
+                                <label for="rememberMe">Remember me</label>
+                            </div>
+                            <a href="#" id="forgotPasswordLink">Forgot Password?</a>
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;">Login</button>
+                        
+                        <div class="auth-links">
+                            <p>Don't have an account? <a href="#" id="registerLink">Register here</a></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Registration Page -->
+        <section id="register" class="page">
+            <div class="auth-container">
+                <div class="auth-box">
+                    <h2 class="auth-title">Create an Account</h2>
+                    
+                    <form id="registerForm" class="auth-form">
+                        <div id="registerMessage"></div>
+                        
+                        <div class="form-group">
+                            <label for="registerName" class="form-label">Full Name</label>
+                            <input type="text" id="registerName" class="form-control">
+                            <div class="error-message" id="registerNameError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="registerEmail" class="form-label">Email Address</label>
+                            <input type="email" id="registerEmail" class="form-control">
+                            <div class="error-message" id="registerEmailError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="registerPhone" class="form-label">Phone Number</label>
+                            <input type="tel" id="registerPhone" class="form-control">
+                            <div class="error-message" id="registerPhoneError"></div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="registerPassword" class="form-label">Password</label>
+                            <input type="password" id="registerPassword" class="form-control">
+                            <div class="error-message" id="registerPasswordError"></div>
+                            <small>Password must be at least 8 characters with uppercase, lowercase, and number</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="registerConfirmPassword" class="form-label">Confirm Password</label>
+                            <input type="password" id="registerConfirmPassword" class="form-control">
+                            <div class="error-message" id="registerConfirmPasswordError"></div>
+                        </div>
+                        
+                        <button type="submit" class="btn" style="width: 100%;">Create Account</button>
+                        
+                        <div class="auth-links">
+                            <p>Already have an account? <a href="#" id="loginLink">Login here</a></p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <a href="#" class="footer-logo" data-page="home">
+                        <i class="fas fa-plane"></i> TravelEase
+                    </a>
+                    <p>Creating unforgettable travel experiences since 2010. Your journey begins with us.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#" data-page="home">Home</a></li>
+                        <li><a href="#" data-page="packages">Packages</a></li>
+                        <li><a href="#" data-page="bookings">My Bookings</a></li>
+                        <li><a href="#" data-page="gallery">Gallery</a></li>
+                        <li><a href="#" data-page="contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Cancellation Policy</a></li>
+                        <li><a href="#">Customer Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info-footer">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Travel Street, Adventure City</p>
+                        <p><i class="fas fa-phone"></i> +1 (234) 567-8900</p>
+                        <p><i class="fas fa-envelope"></i> travelease283@gmail.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 TravelEase. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
